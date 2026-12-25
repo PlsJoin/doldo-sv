@@ -8,12 +8,12 @@
 <style>
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
-  body { font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; background:#12160c; color:#f0eedd; line-height:1.85; }
-  header { display:flex; justify-content:space-between; align-items:center; padding:14px 20px; background:#0c0f07; }
+  body { font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; background:#ffffff; color:#222222; line-height:1.85; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:14px 20px; background:#ffffff; border-bottom:1px solid #e3e3e3; }
   .logo { font-size:20px; font-weight:800; letter-spacing:.06em; }
-  .logo span { color:#7ed957; }
-  nav a { color:#d8dcC6; color:#d8dcc6; text-decoration:none; font-size:14px; font-weight:700; margin-left:20px; }
-  nav a:hover { color:#7ed957; }
+  .logo span { color:#3f9e2c; }
+  nav a { color:#333333; text-decoration:none; font-size:14px; font-weight:700; margin-left:20px; }
+  nav a:hover { color:#3f9e2c; }
   .grass { height:14px; background:
     repeating-linear-gradient(90deg,#57a83a 0 14px,#4c9633 14px 28px,#63b843 28px 42px,#4c9633 42px 56px) top/100% 6px no-repeat,
     repeating-linear-gradient(90deg,#6b4a2a 0 14px,#5d3f23 14px 28px,#77522f 28px 42px,#5d3f23 42px 56px) bottom/100% 8px no-repeat; }
@@ -36,31 +36,31 @@
   section:first-child { margin-top:0; }
   h2 { font-size:28px; letter-spacing:.04em; display:flex; align-items:center; gap:12px; margin-bottom:8px; }
   h2::before { content:""; width:16px; height:16px; flex:none; background:#57a83a; box-shadow:inset 0 -5px 0 #6b4a2a, 2px 2px 0 rgba(0,0,0,.5); }
-  .sec-lead { color:#c3c9ae; margin-bottom:24px; }
+  .sec-lead { color:#5a5a5a; margin-bottom:24px; }
   .features { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  .features li { background:#1b2212; border:1px solid #2e3a1e; border-bottom:4px solid #0c0f07; padding:20px; }
+  .features li { background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; padding:20px; }
   .features li.wide { grid-column:1 / -1; }
-  .features strong { display:block; font-size:18px; color:#a8e063; margin-bottom:6px; }
-  .features p { color:#e6e4d2; font-size:15px; }
-  .world { background:#1b2212; border:1px solid #2e3a1e; border-bottom:4px solid #0c0f07; padding:26px; }
+  .features strong { display:block; font-size:18px; color:#2e7d1e; margin-bottom:6px; }
+  .features p { color:#3d3d3d; font-size:15px; }
+  .world { background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; padding:26px; }
   .world h3 { font-size:26px; letter-spacing:.03em; }
-  .world h3 span { color:#a8e063; font-size:15px; font-weight:800; margin-left:10px; letter-spacing:.1em; }
-  .world p { margin-top:12px; color:#e6e4d2; }
+  .world h3 span { color:#2e7d1e; font-size:15px; font-weight:800; margin-left:10px; letter-spacing:.1em; }
+  .world p { margin-top:12px; color:#3d3d3d; }
   .world table { width:100%; border-collapse:collapse; margin-top:20px; font-size:15px; }
-  .world th,.world td { padding:11px 14px; border-bottom:1px solid #2e3a1e; text-align:left; }
-  .world th { color:#a8e063; font-size:13px; letter-spacing:.1em; }
+  .world th,.world td { padding:11px 14px; border-bottom:1px solid #e8e8e8; text-align:left; }
+  .world th { color:#2e7d1e; font-size:13px; letter-spacing:.1em; }
   .world tr:last-child td { border-bottom:none; }
   ol.join { list-style:none; counter-reset:step; }
-  ol.join > li { counter-increment:step; position:relative; padding:22px 22px 22px 84px; background:#1b2212; border:1px solid #2e3a1e; border-bottom:4px solid #0c0f07; margin-top:14px; }
+  ol.join > li { counter-increment:step; position:relative; padding:22px 22px 22px 84px; background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; margin-top:14px; }
   ol.join > li::before { content:counter(step); position:absolute; left:22px; top:20px; width:42px; height:42px; line-height:42px; text-align:center; font-size:22px; font-weight:800; color:#0c0f07; background:#7ed957; box-shadow:inset 0 -5px 0 rgba(0,0,0,.3), 2px 2px 0 rgba(0,0,0,.5); }
   ol.join strong { display:block; font-size:19px; margin-bottom:4px; }
-  ol.join p { color:#e6e4d2; font-size:15px; }
+  ol.join p { color:#3d3d3d; font-size:15px; }
   .copy-row { margin-top:16px; display:flex; max-width:520px; }
-  .copy-name { flex:1; background:#0c0f07; border:2px solid #000; border-right:none; box-shadow:inset 0 3px 0 rgba(0,0,0,.6), inset 0 -2px 0 rgba(255,255,255,.12); padding:13px 18px; font-size:21px; font-weight:800; letter-spacing:.04em; user-select:all; display:flex; align-items:center; }
+  .copy-name { flex:1; background:#f4f4f4; color:#222222; border:2px solid #000; border-right:none; box-shadow:inset 0 3px 0 rgba(0,0,0,.08); padding:13px 18px; font-size:21px; font-weight:800; letter-spacing:.04em; user-select:all; display:flex; align-items:center; }
   .copy-btn { flex:none; }
-  .copy-note { margin-top:10px; font-size:13px; color:#a9b18f; }
+  .copy-note { margin-top:10px; font-size:13px; color:#777777; }
   .join .buttons { margin-top:16px; }
-  footer { border-top:1px solid #2e3a1e; padding:26px 20px; text-align:center; font-size:13px; color:#8b9474; background:#0c0f07; }
+  footer { border-top:1px solid #e3e3e3; padding:26px 20px; text-align:center; font-size:13px; color:#888888; background:#ffffff; }
   @media (max-width:680px) {
     .hero h1 { font-size:38px; }
     .hero img { height:58vh; }
@@ -79,8 +79,8 @@
   <div class="logo">ドル<span>鯖</span></div>
   <nav>
     <a href="#about">ドル鯖について</a>
-    <a href="#world">ワールド</a>
     <a href="#join">参加方法</a>
+    <a href="#world">ワールド</a>
     <a href="https://discord.gg/QHxfQFdHB9">Discord</a>
   </nav>
 </header>
@@ -130,22 +130,6 @@
     </ul>
   </section>
 
-  <section id="world">
-    <h2>ワールド</h2>
-    <p class="sec-lead">今開いているワールドはこれです。企画や季節で入れ替わります。</p>
-    <div class="world">
-      <h3>木こり鯖<span>伐って、売って、強くなる</span></h3>
-      <p>斧で原木を1本壊すと、木がまるごと伐れます。集めた原木を売ればお金、伐ればレベル。素材を集めて斧をクラフトすれば、伐る速さが目に見えて変わります。レアな木を5スタック持つ猛者もいます。追いつけるかどうかは、伐った量次第です。</p>
-      <table>
-        <tr><th>森</th><th>条件</th><th>中身</th></tr>
-        <tr><td><strong>オークの森</strong></td><td>最初から</td><td>出発点。たまに樹液付き原木が出る</td></tr>
-        <tr><td><strong>ダークオークの森</strong></td><td>奥へ進む</td><td>原木が高く売れる。強い斧の素材が集まる</td></tr>
-        <tr><td><strong>白樺の森</strong></td><td>Lv.32から</td><td>今いちばん奥。白樺の斧の素材が集まる</td></tr>
-      </table>
-      <p>斧はクラフト制で、見習いの斧から駆け出しの斧、ダークオークの斧、白樺の斧へ。イベント限定のクリスマスの斧みたいな物も出ます。</p>
-    </div>
-  </section>
-
   <section id="join">
     <h2>参加方法</h2>
     <p class="sec-lead">案内はこのページが正本です。手順は3つだけです。</p>
@@ -172,7 +156,23 @@
       </li>
     </ol>
   </section>
-</main>
+<section id="world">
+    <h2>ワールド</h2>
+    <p class="sec-lead">今開いているワールドはこれです。企画や季節で入れ替わります。</p>
+    <div class="world">
+      <h3>木こり鯖<span>伐って、売って、強くなる</span></h3>
+      <p>斧で原木を1本壊すと、木がまるごと伐れます。集めた原木を売ればお金、伐ればレベル。素材を集めて斧をクラフトすれば、伐る速さが目に見えて変わります。レアな木を5スタック持つ猛者もいます。追いつけるかどうかは、伐った量次第です。</p>
+      <table>
+        <tr><th>森</th><th>条件</th><th>中身</th></tr>
+        <tr><td><strong>オークの森</strong></td><td>最初から</td><td>出発点。たまに樹液付き原木が出る</td></tr>
+        <tr><td><strong>ダークオークの森</strong></td><td>奥へ進む</td><td>原木が高く売れる。強い斧の素材が集まる</td></tr>
+        <tr><td><strong>白樺の森</strong></td><td>Lv.32から</td><td>今いちばん奥。白樺の斧の素材が集まる</td></tr>
+      </table>
+      <p>斧はクラフト制で、見習いの斧から駆け出しの斧、ダークオークの斧、白樺の斧へ。イベント限定のクリスマスの斧みたいな物も出ます。</p>
+    </div>
+  </section>
+
+  </main>
 <footer>ドル鯖 公式HP</footer>
 <script>
   document.getElementById('copy-btn').addEventListener('click', function () {
