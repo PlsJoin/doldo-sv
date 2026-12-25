@@ -8,11 +8,13 @@
 <style>
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
-  body { font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; background:#ffffff; color:#222222; line-height:1.85; }
+  body { font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; background:#ffffff; color:#161616; line-height:1.85; font-weight:500; }
   header { display:flex; justify-content:space-between; align-items:center; padding:14px 20px; background:#ffffff; border-bottom:1px solid #e3e3e3; }
-  .logo { font-size:20px; font-weight:800; letter-spacing:.06em; }
+  .logo { display:flex; align-items:center; gap:10px; font-size:23px; font-weight:800; letter-spacing:.05em; color:#161616; }
+  .logo-mark { width:30px; height:30px; flex:none; border:2px solid #000; background:linear-gradient(180deg,#57a83a 0 38%,#6b4a2a 38% 100%); box-shadow:inset 0 3px 0 rgba(255,255,255,.35), inset 0 -4px 0 rgba(0,0,0,.3); }
+  .logo small { display:block; font-size:10px; font-weight:800; letter-spacing:.28em; color:#2e7d1e; line-height:1.2; }
   .logo span { color:#3f9e2c; }
-  nav a { color:#333333; text-decoration:none; font-size:14px; font-weight:700; margin-left:20px; }
+  nav a { color:#1c1c1c; text-decoration:none; font-size:14px; font-weight:700; margin-left:20px; }
   nav a:hover { color:#3f9e2c; }
   .grass { height:14px; background:
     repeating-linear-gradient(90deg,#57a83a 0 14px,#4c9633 14px 28px,#63b843 28px 42px,#4c9633 42px 56px) top/100% 6px no-repeat,
@@ -29,23 +31,25 @@
   .btn { display:inline-block; padding:14px 32px; font-weight:800; font-size:16px; text-decoration:none; color:#fff; background:#4c9633; border:2px solid #000; box-shadow:inset 0 3px 0 rgba(255,255,255,.35), inset 0 -4px 0 rgba(0,0,0,.35), inset 3px 0 0 rgba(255,255,255,.18), inset -3px 0 0 rgba(0,0,0,.22); text-shadow:2px 2px 0 rgba(0,0,0,.4); cursor:pointer; font-family:inherit; }
   .btn:hover { background:#57a83a; }
   .btn:active { box-shadow:inset 0 -2px 0 rgba(255,255,255,.25), inset 0 4px 0 rgba(0,0,0,.35); transform:translateY(1px); }
-  .btn-gray { background:#6f6f6f; }
-  .btn-gray:hover { background:#7d7d7d; }
+  .btn-gray { background:#5865f2; }
+  .btn-gray:hover { background:#6a76f5; }
+  .btn-discord { background:#5865f2; }
+  .btn-discord:hover { background:#6a76f5; }
   main { max-width:880px; margin:0 auto; padding:52px 20px 80px; }
   section { margin-top:64px; }
   section:first-child { margin-top:0; }
   h2 { font-size:28px; letter-spacing:.04em; display:flex; align-items:center; gap:12px; margin-bottom:8px; }
   h2::before { content:""; width:16px; height:16px; flex:none; background:#57a83a; box-shadow:inset 0 -5px 0 #6b4a2a, 2px 2px 0 rgba(0,0,0,.5); }
-  .sec-lead { color:#5a5a5a; margin-bottom:24px; }
+  .sec-lead { color:#333333; font-weight:600; margin-bottom:24px; }
   .features { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:14px; }
   .features li { background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; padding:20px; }
   .features li.wide { grid-column:1 / -1; }
   .features strong { display:block; font-size:18px; color:#2e7d1e; margin-bottom:6px; }
-  .features p { color:#3d3d3d; font-size:15px; }
+  .features p { color:#1f1f1f; font-size:15.5px; }
   .world { background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; padding:26px; }
   .world h3 { font-size:26px; letter-spacing:.03em; }
   .world h3 span { color:#2e7d1e; font-size:15px; font-weight:800; margin-left:10px; letter-spacing:.1em; }
-  .world p { margin-top:12px; color:#3d3d3d; }
+  .world p { margin-top:12px; color:#1f1f1f; }
   .world table { width:100%; border-collapse:collapse; margin-top:20px; font-size:15px; }
   .world th,.world td { padding:11px 14px; border-bottom:1px solid #e8e8e8; text-align:left; }
   .world th { color:#2e7d1e; font-size:13px; letter-spacing:.1em; }
@@ -54,13 +58,13 @@
   ol.join > li { counter-increment:step; position:relative; padding:22px 22px 22px 84px; background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; margin-top:14px; }
   ol.join > li::before { content:counter(step); position:absolute; left:22px; top:20px; width:42px; height:42px; line-height:42px; text-align:center; font-size:22px; font-weight:800; color:#0c0f07; background:#7ed957; box-shadow:inset 0 -5px 0 rgba(0,0,0,.3), 2px 2px 0 rgba(0,0,0,.5); }
   ol.join strong { display:block; font-size:19px; margin-bottom:4px; }
-  ol.join p { color:#3d3d3d; font-size:15px; }
+  ol.join p { color:#1f1f1f; font-size:15.5px; }
   .copy-row { margin-top:16px; display:flex; max-width:520px; }
   .copy-name { flex:1; background:#f4f4f4; color:#222222; border:2px solid #000; border-right:none; box-shadow:inset 0 3px 0 rgba(0,0,0,.08); padding:13px 18px; font-size:21px; font-weight:800; letter-spacing:.04em; user-select:all; display:flex; align-items:center; }
   .copy-btn { flex:none; }
-  .copy-note { margin-top:10px; font-size:13px; color:#777777; }
+  .copy-note { margin-top:10px; font-size:13.5px; color:#444444; font-weight:600; }
   .join .buttons { margin-top:16px; }
-  footer { border-top:1px solid #e3e3e3; padding:26px 20px; text-align:center; font-size:13px; color:#888888; background:#ffffff; }
+  footer { border-top:1px solid #e3e3e3; padding:26px 20px; text-align:center; font-size:13.5px; color:#555555; font-weight:600; background:#ffffff; }
   @media (max-width:680px) {
     .hero h1 { font-size:38px; }
     .hero img { height:58vh; }
@@ -76,7 +80,7 @@
 </head>
 <body>
 <header>
-  <div class="logo">ドル<span>鯖</span></div>
+  <div class="logo"><span class="logo-mark"></span><span>ドル鯖<small>DOLDO SERVER</small></span></div>
   <nav>
     <a href="#about">ドル鯖について</a>
     <a href="#join">参加方法</a>
@@ -138,7 +142,7 @@
         <strong>Discordに入る</strong>
         <p>解放通知と参加の案内はDiscordで行っています。ワールドが開くタイミングはここで分かります。</p>
         <div class="buttons">
-          <a class="btn" href="https://discord.gg/QHxfQFdHB9">Discordに参加する</a>
+          <a class="btn btn-discord" href="https://discord.gg/QHxfQFdHB9">Discordに参加する</a>
         </div>
       </li>
       <li>
