@@ -193,6 +193,10 @@
 </main>
 <footer>ドル鯖 公式HP</footer>
 <script>
+  if (performance.getEntriesByType('navigation')[0] && performance.getEntriesByType('navigation')[0].type === 'reload') {
+    history.replaceState(null, '', location.pathname);
+    window.scrollTo(0, 0);
+  }
   document.getElementById('copy-btn').addEventListener('click', function () {
     var name = document.getElementById('friend-name').textContent.trim();
     function done() { document.getElementById('copy-note').textContent='コピーしました'; }
