@@ -66,7 +66,7 @@
   .copy-row { margin-top:16px; display:flex; max-width:520px; }
   .copy-name { flex:1; background:#f4f4f4; color:#222222; border:2px solid #000; border-right:none; box-shadow:inset 0 3px 0 rgba(0,0,0,.08); padding:13px 18px; font-size:21px; font-weight:800; letter-spacing:.04em; user-select:all; display:flex; align-items:center; }
   .copy-btn { flex:none; }
-  .copy-note { margin-top:10px; font-size:13.5px; color:#444444; font-weight:600; }
+  .copy-note { margin-top:8px; min-height:1.4em; font-size:13.5px; color:#2e7d1e; font-weight:700; }
   .join .buttons { margin-top:16px; }
   footer { border-top:1px solid #e3e3e3; padding:26px 20px; text-align:center; font-size:13.5px; color:#555555; font-weight:600; background:#ffffff; }
 
@@ -167,6 +167,7 @@
           <div class="copy-name" id="friend-name">Doldo BE</div>
           <button class="btn copy-btn" id="copy-btn" type="button">コピー</button>
         </div>
+        <p class="copy-note" id="copy-note"></p>
       </li>
       <li>
         <strong>ワールドに入る</strong>
@@ -194,8 +195,8 @@
 <script>
   document.getElementById('copy-btn').addEventListener('click', function () {
     var name = document.getElementById('friend-name').textContent.trim();
-    function done() { var b=document.getElementById('copy-btn'); b.textContent='コピーしました'; setTimeout(function(){b.textContent='コピー';},1600); }
-    function fail() { var b=document.getElementById('copy-btn'); b.textContent='コピー失敗'; setTimeout(function(){b.textContent='コピー';},1600); }
+    function done() { document.getElementById('copy-note').textContent='コピーしました'; }
+    function fail() { document.getElementById('copy-note').textContent='コピーできませんでした'; }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(name).then(done, fail);
     } else {
