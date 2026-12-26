@@ -41,6 +41,8 @@
   h2 { font-size:28px; letter-spacing:.04em; display:flex; align-items:center; gap:12px; margin-bottom:8px; }
   h2::before { content:""; width:16px; height:16px; flex:none; background:#57a83a; box-shadow:inset 0 -5px 0 #6b4a2a, 2px 2px 0 rgba(0,0,0,.5); }
   .sec-lead { color:#333333; font-weight:600; margin-bottom:24px; }
+  .lead-quote { display:block; font-size:clamp(19px,5.2vw,24px); font-weight:800; color:#161616; line-height:1.5; }
+  .lead-sub { display:block; margin-top:8px; font-size:15.5px; font-weight:600; color:#333333; line-height:1.8; }
   .features { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:14px; }
   .features li { background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; padding:20px; }
   .features li.wide { grid-column:1 / -1; }
@@ -127,7 +129,7 @@
 <main>
   <section id="about">
     <h2>ドル鯖について</h2>
-    <p class="sec-lead">「活気のある、本気で楽しめる鯖ないかな...」<br>そんな人にこそ参加してほしいです！<br>ドル鯖では治安を徹底して管理し、<br>クオリティの高いアドオンを制作しています。</p>
+    <p class="sec-lead"><span class="lead-quote">「活気のある、本気で楽しめる鯖ないかな...」</span><span class="lead-sub">そんな人にこそ参加してほしいです！<br>ドル鯖では治安を徹底して管理し、クオリティの高いアドオンを制作しています。</span></p>
     <ul class="features">
       <li>
         <strong>気軽に参加できる</strong>
