@@ -44,9 +44,14 @@
   .lead-quote { display:block; font-size:clamp(19px,5.2vw,24px); font-weight:800; color:#161616; line-height:1.5; }
   .lead-sub { display:block; margin-top:8px; font-size:15.5px; font-weight:600; color:#333333; line-height:1.8; }
   .features { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  .features li { background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; padding:20px; }
+  .features li { position:relative; background:#ffffff; border:2px solid #161616; box-shadow:4px 4px 0 rgba(0,0,0,.18); padding:26px 20px 20px; }
+  .features li::before { content:""; position:absolute; top:0; left:0; right:0; height:10px; background:repeating-linear-gradient(90deg,#57a83a 0 14px,#4c9633 14px 28px,#63b843 28px 42px,#4c9633 42px 56px); border-bottom:2px solid #161616; }
   .features li.wide { grid-column:1 / -1; }
-  .features strong { display:block; font-size:18px; color:#2e7d1e; margin-bottom:6px; }
+  .features li.wide::before { background:repeating-linear-gradient(90deg,#5865f2 0 14px,#4752c4 14px 28px,#6a76f5 28px 42px,#4752c4 42px 56px); }
+  .features li.wide strong { color:#4752c4; }
+  .features strong { display:flex; align-items:center; gap:9px; font-size:19px; color:#2e7d1e; margin-bottom:7px; }
+  .features strong::before { content:""; width:13px; height:13px; flex:none; background:#57a83a; box-shadow:inset 0 -4px 0 #6b4a2a, 2px 2px 0 rgba(0,0,0,.45); }
+  .features li.wide strong::before { background:#5865f2; box-shadow:inset 0 -4px 0 #4752c4, 2px 2px 0 rgba(0,0,0,.45); }
   .features p { color:#1f1f1f; font-size:15.5px; }
   .world { background:#ffffff; border:1px solid #dddddd; border-bottom:4px solid #e8e8e8; padding:26px; }
   .world h3 { font-size:26px; letter-spacing:.03em; }
@@ -149,7 +154,7 @@
       </li>
       <li class="wide">
         <strong>困ったときはDiscordへ</strong>
-        <p>質問・報告・相談はDiscordで受けています。入り方は下の参加方法だけで大丈夫です。</p>
+        <p>質問・報告・相談はDiscordで受けています。Discordであなたを待っています！</p>
       </li>
     </ul>
   </section>
